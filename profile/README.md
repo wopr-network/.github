@@ -4,17 +4,17 @@
 
 ## Burn-Up
 
-![Burn-Up Chart](https://quickchart.io/chart/render/zf-1b141330-77fb-4881-8d8b-b64849375bf6)
+![Burn-Up Chart](https://quickchart.io/chart/render/zf-d158a83f-d72d-4f79-b8d3-63cbd4434881)
 
 ## Velocity
 
-![Weekly Velocity](https://quickchart.io/chart/render/zf-26a59de1-1bfa-4b19-84ad-121ce4c445c6)
+![Weekly Velocity](https://quickchart.io/chart/render/zf-0e4d9f69-6ae2-4e68-8cd0-aea4ae3fb16c)
 
 ## Priority Distribution &nbsp; Issue States
 
 <p>
-<img src="https://quickchart.io/chart/render/zf-e03e4060-0dc5-44f3-b87d-097c7232c817" width="400" alt="Priority Distribution" />
-<img src="https://quickchart.io/chart/render/zf-d92ed63d-13e7-491d-9d57-65c156071dbf" width="400" alt="Issue States" />
+<img src="https://quickchart.io/chart/render/zf-28a81af5-bc76-4dab-a0af-0d85cc1023aa" width="400" alt="Priority Distribution" />
+<img src="https://quickchart.io/chart/render/zf-1d62715a-1bf6-4dba-bc66-7969bbe6b23b" width="400" alt="Issue States" />
 </p>
 
 
@@ -26,4 +26,4 @@
 
 ---
 
-**0** of **0** issues completed &bull; Updated 2026-12-07 01:00 UTC
+**0** of **0** issues completed &bull; Updated 2026-12-07 11:05 UTC
